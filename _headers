@@ -1,0 +1,30 @@
+# Cabeceras HTTP recomendadas para CFP · Psicología Infanto-Juvenil
+# Compatible con Netlify, Cloudflare Pages y formatos equivalentes (_headers).
+# Si el hosting no soporta este archivo, configura las mismas cabeceras en el panel del proveedor.
+# Nota: la CSP también está declarada como <meta http-equiv> en index.html; aquí se añaden
+# directivas que solo funcionan por cabecera (frame-ancestors) y se mantiene el resto alineado.
+
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+
+# Los archivos estáticos con hash o versión pueden cachearse de forma agresiva.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/favicon.svg
+  Cache-Control: public, max-age=604800
+
+/*.css
+  Cache-Control: public, max-age=86400
+
+/*.js
+  Cache-Control: public, max-age=86400
+
+/
+  Cache-Control: public, max-age=0, must-revalidate

@@ -1,0 +1,7 @@
+# CFP - Psicologia Infanto-Juvenil - Vina del Mar
+# Sitio de una sola pagina: se permite el rastreo completo.
+User-agent: *
+Allow: /
+
+# Cuando el dominio .cl definitivo este confirmado, descomentar y ajustar:
+# Sitemap: https://www.cfp-psicologia.cl/sitemap.xml

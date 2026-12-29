@@ -1,0 +1,520 @@
+<!doctype html>
+<!--
+  CFP · Psicología Infanto-Juvenil — Landing page
+  PENDIENTES ANTES DE PUBLICAR (detalle en AGENTS.md):
+  1. WhatsApp: reemplazar 56900000000 por el número oficial en todos los enlaces wa.me.
+  2. Dominio: reemplazar https://www.cfp-psicologia.cl en canonical, Open Graph y JSON-LD.
+  3. Dirección, horarios y correo corporativo: confirmar y actualizar el pie de página y JSON-LD.
+
+  Cabeceras HTTP seguras recomendadas (equivalente en _headers):
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+-->
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FCF9FA">
+  <meta name="robots" content="index, follow">
+
+  <!-- SEO local: reemplazar el dominio de ejemplo por el dominio .cl definitivo -->
+  <title>CFP | Psicólogo Infanto-Juvenil en Viña del Mar</title>
+  <meta name="description" content="Psicólogo infanto-juvenil en Viña del Mar. Acompañamiento cercano para niños, niñas, jóvenes y sus familias. 5 años de experiencia clínica. Agenda por WhatsApp.">
+  <link rel="canonical" href="https://www.cfp-psicologia.cl/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CFP · Psicología Infanto-Juvenil">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="CFP | Psicólogo Infanto-Juvenil en Viña del Mar">
+  <meta property="og:description" content="Un espacio pensado para niños, niñas y jóvenes, donde padres, madres y cuidadores encuentran orientación humana, cercana y basada en el juego y la confianza.">
+  <meta property="og:url" content="https://www.cfp-psicologia.cl/">
+  <meta property="og:image" content="https://www.cfp-psicologia.cl/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CFP Psicología Infanto-Juvenil: acompañamiento cercano para el bienestar emocional de niños, niñas y jóvenes en Viña del Mar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CFP | Psicólogo Infanto-Juvenil en Viña del Mar">
+  <meta name="twitter:description" content="Acompañamiento psicológico cercano para niños, niñas, jóvenes y sus familias en Viña del Mar. Agenda tu hora por WhatsApp.">
+  <meta name="twitter:image" content="https://www.cfp-psicologia.cl/assets/og-image.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero-consulta-1000.webp" imagesrcset="assets/hero-consulta-700.webp 700w, assets/hero-consulta-1000.webp 1000w" imagesizes="(min-width: 78rem) 31rem, (min-width: 64rem) 38vw, (min-width: 40rem) 27rem, calc(100vw - 2.5rem)" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+
+  <!-- Datos estructurados: reemplazar dominio, teléfono y dirección antes de publicar -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["MedicalBusiness", "LocalBusiness"],
+        "@id": "https://www.cfp-psicologia.cl/#consultorio",
+        "name": "CFP | Psicología Infanto-Juvenil",
+        "alternateName": "CFP Psicología Infanto-Juvenil Viña del Mar",
+        "description": "Atención psicológica infanto-juvenil en Viña del Mar. Acompañamiento cercano para niños, niñas, jóvenes y sus familias, con foco en el vínculo, el juego y la confianza.",
+        "url": "https://www.cfp-psicologia.cl/",
+        "image": "https://www.cfp-psicologia.cl/assets/og-image.jpg",
+        "logo": "https://www.cfp-psicologia.cl/favicon.svg",
+        "telephone": "+56900000000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Dirección por confirmar",
+          "addressLocality": "Viña del Mar",
+          "addressRegion": "Región de Valparaíso",
+          "addressCountry": "CL"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Viña del Mar"
+        },
+        "knowsAbout": [
+          "Psicología infanto-juvenil",
+          "Salud mental de niños, niñas y jóvenes",
+          "Acompañamiento familiar"
+        ],
+        "audience": {
+          "@type": "PeopleAudience",
+          "audienceType": "Niños, niñas, jóvenes y adultos responsables"
+        },
+        "inLanguage": "es-CL"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.cfp-psicologia.cl/#preguntas-frecuentes",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo sé si es momento de consultar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No necesitas tener certeza ni esperar a que exista un problema grave. Si notas cambios que se sostienen en el ánimo, el sueño, el comportamiento o las relaciones de tu hijo, hija o joven —o si algo te preocupa como adulto responsable—, una primera conversación puede ayudarte a ordenar lo que pasa y decidir el siguiente paso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Los padres, madres o cuidadores participan del proceso?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, siempre. El acompañamiento incluye entrevistas y devoluciones con quienes cuidan a N.N.J., porque el bienestar también se construye en casa. Todo lo que se conversa se trata con confidencialidad y, según la edad y etapa del joven, se acuerda qué se comparte con la familia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto dura cada sesión y con qué frecuencia se atiende?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cada sesión dura entre 45 y 50 minutos. La frecuencia habitual es semanal, aunque se define al inicio según las necesidades de cada N.N.J. y se revisa en conjunto a medida que avanza el proceso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La atención es presencial en Viña del Mar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. La atención presencial se realiza en Viña del Mar, en un espacio pensado para que niños, niñas y jóvenes se sientan cómodos. La dirección exacta y los horarios disponibles se confirman por WhatsApp al agendar. Si vives fuera de la ciudad, escríbeme para evaluar si la atención online es una alternativa adecuada para el caso."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Sprite de iconos SVG: sin peticiones externas -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.695.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </symbol>
+    <symbol id="icon-flower" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 2.4c2.3 2.5 2.3 5.8 0 8.2-2.3-2.4-2.3-5.7 0-8.2Z"/>
+      <path fill="currentColor" d="M12 2.4c2.3 2.5 2.3 5.8 0 8.2-2.3-2.4-2.3-5.7 0-8.2Z" transform="rotate(90 12 12)"/>
+      <path fill="currentColor" d="M12 2.4c2.3 2.5 2.3 5.8 0 8.2-2.3-2.4-2.3-5.7 0-8.2Z" transform="rotate(180 12 12)"/>
+      <path fill="currentColor" d="M12 2.4c2.3 2.5 2.3 5.8 0 8.2-2.3-2.4-2.3-5.7 0-8.2Z" transform="rotate(270 12 12)"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path fill="currentColor" d="m12 2.6 2.8 5.7 6.3.9-4.5 4.4 1 6.2-5.6-3-5.6 3 1-6.2L3 9.2l6.3-.9L12 2.6Z"/>
+    </symbol>
+    <symbol id="icon-sprout" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21v-9.5"/>
+        <path d="M12 14.2c-4.2.2-6.6-1.8-7-5.5 4-.3 6.4 1.6 7 5.5Z"/>
+        <path d="M12 10.8c.4-3.8 2.6-5.8 6.5-6 .1 3.9-2.2 6-6.5 6Z"/>
+      </g>
+    </symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M3.8 10.7 12 3.8l8.2 6.9v8.4a1 1 0 0 1-1 1h-4.6v-5.8H9.4v5.8H4.8a1 1 0 0 1-1-1v-8.4Z"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21.2s6.6-5.6 6.6-10.4a6.6 6.6 0 1 0-13.2 0c0 4.8 6.6 10.4 6.6 10.4Z"/>
+        <circle cx="12" cy="10.6" r="2.3"/>
+      </g>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.6 4.2 4.2L19 7.2"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="CFP, Psicología Infanto-Juvenil — Volver al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-initials">CFP</span>
+          <svg class="brand-petal" viewBox="0 0 24 24" focusable="false"><use href="#icon-flower"></use></svg>
+        </span>
+        <span class="brand-sub" aria-hidden="true">Psicología <span>Infanto-Juvenil</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir menú de navegación">
+        <span class="menu-toggle__label" data-menu-label>Menú</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="navegacion" aria-label="Navegación principal">
+        <ul class="nav-list" role="list">
+          <li><a href="#enfoque">Enfoque</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+        <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+        <a class="btn btn--primary btn--compact" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+          <span>Agendar por WhatsApp</span>
+          <span class="sr-only"> (se abre en una pestaña nueva)</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 1. Hero asimétrico 7/5 -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-badge">
+            <svg class="icon hero-badge__star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-star"></use></svg>
+            <span>5 años de experiencia clínica <span class="hero-badge__dot" aria-hidden="true">·</span> Viña del Mar</span>
+          </p>
+
+          <h1 id="hero-title">Acompañamiento cercano para el bienestar emocional de niños, niñas y jóvenes.</h1>
+
+          <p class="hero-lead">Un espacio pensado para N.N.J., donde padres, madres y cuidadores encuentran orientación humana, cercana y basada en el juego y la confianza.</p>
+
+          <ul class="hero-points" role="list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-sprout"></use></svg>
+              <span>Atención enfocada en N.N.J. y adaptada a su etapa de desarrollo</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-home"></use></svg>
+              <span>Espacio cálido, seguro y de confianza en Viña del Mar</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+            <a class="btn btn--primary btn--large" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              <span>Agendar consulta vía WhatsApp</span>
+              <span class="sr-only"> (se abre en una pestaña nueva)</span>
+            </a>
+            <a class="link-arrow" href="#enfoque">
+              <span>Conoce nuestra metodología</span>
+              <span class="link-arrow__mark" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="hero-figure">
+            <img
+              src="assets/hero-consulta-1000.webp"
+              srcset="assets/hero-consulta-700.webp 700w, assets/hero-consulta-1000.webp 1000w"
+              sizes="(min-width: 78rem) 31rem, (min-width: 64rem) 38vw, (min-width: 40rem) 27rem, calc(100vw - 2.5rem)"
+              width="1000"
+              height="1250"
+              alt="Dos niños dibujan con lápices de colores en el suelo de una sala cálida y luminosa, con un sofá verde y madera natural."
+              fetchpriority="high"
+              decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Bento grid desigual: por qué este espacio es distinto -->
+    <section class="section bento" id="enfoque" aria-labelledby="enfoque-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="enfoque-title">Por qué este espacio se siente distinto.</h2>
+          <p>No se trata solo de una hora de consulta. Se trata de cómo se siente tu hijo, hija o joven al entrar, cómo se sienten ustedes al conversar y qué se llevan a casa.</p>
+        </header>
+
+        <div class="bento-grid">
+          <article class="card card--bond" aria-labelledby="bond-title">
+            <svg class="bond-art" viewBox="0 0 260 260" aria-hidden="true" focusable="false">
+              <circle cx="176" cy="78" r="94" fill="#FCF9FA" fill-opacity=".34"/>
+              <circle cx="176" cy="78" r="94" fill="none" stroke="#7E3552" stroke-width="1.5"/>
+              <circle cx="132" cy="122" r="94" fill="none" stroke="#231921" stroke-opacity=".22" stroke-width="1.5"/>
+              <circle cx="218" cy="122" r="10" fill="#DDE7E1"/>
+            </svg>
+
+            <span class="tag">Vínculo terapéutico</span>
+            <h3 id="bond-title">La cercanía no es un extra: es parte del acompañamiento.</h3>
+            <p class="card-lead">Aquí los niños, niñas y jóvenes no tienen que “portarse bien” para ser escuchados. Jugamos, conversamos y creamos un espacio seguro donde pueden mostrar lo que les pasa, a su ritmo.</p>
+
+            <ul class="bond-list" role="list">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-flower"></use></svg>
+                <span>Un lenguaje adecuado para cada edad y etapa</span>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-flower"></use></svg>
+                <span>Juego, expresión y escucha, sin apuro</span>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-flower"></use></svg>
+                <span>Límites claros y un trato respetuoso</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card card--family" aria-labelledby="family-title">
+            <span class="tag">Familia</span>
+            <h3 id="family-title">La familia también es parte del proceso.</h3>
+            <p>El acompañamiento sigue en casa. Te entrego orientaciones claras y un espacio para preguntar, para que sepas cómo acompañar sin la presión de hacerlo todo perfecto.</p>
+          </article>
+
+          <article class="card card--detail" aria-labelledby="detail-title">
+            <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-flower"></use></svg>
+            <h3 id="detail-title">Atención al detalle</h3>
+            <p>Cada sesión se prepara pensando en quien llega: su edad, sus intereses y lo que necesita para sentirse cómodo.</p>
+          </article>
+
+          <article class="card card--experience" id="experiencia" aria-labelledby="experiencia-title">
+            <h3 id="experiencia-title">
+              <span class="exp-number" aria-hidden="true">5</span>
+              <span class="exp-text"><span class="sr-only">5 </span>años de experiencia clínica</span>
+            </h3>
+            <p>En distintos espacios de atención clínica, acompañando procesos de niños, niñas, jóvenes y sus familias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Proceso en tres pasos -->
+    <section class="section process" id="proceso" aria-labelledby="proceso-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="proceso-title">Un primer paso tranquilo, tres momentos claros.</h2>
+          <p>Sin formularios eternos ni tecnicismos. Te explico cada etapa para que sepas qué esperar desde el primer mensaje.</p>
+        </header>
+
+        <ol class="process-list" role="list">
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">1</span>
+            <span class="process-kicker">Primer paso</span>
+            <h3>Primer contacto por WhatsApp</h3>
+            <p>Me cuentas brevemente qué te preocupa y qué te gustaría lograr. Te respondo con calma y coordinamos una primera hora.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">2</span>
+            <span class="process-kicker">Evaluación</span>
+            <h3>Sesión de evaluación con foco en N.N.J.</h3>
+            <p>Conversamos con adultos responsables y conocemos a tu hijo, hija o joven. Escuchamos su historia y le damos espacio para expresarse con confianza.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">3</span>
+            <span class="process-kicker">Acompañamiento</span>
+            <h3>Plan de acompañamiento cercano y claro</h3>
+            <p>Acordamos objetivos, frecuencia y estrategias concretas para acompañar el proceso también en casa, explicadas sin tecnicismos.</p>
+          </li>
+        </ol>
+
+        <p class="process-cta">
+          <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+          <a class="link-arrow" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer">
+            <span>Dar el primer paso por WhatsApp</span>
+            <span class="link-arrow__mark" aria-hidden="true">→</span>
+            <span class="sr-only"> (se abre en una pestaña nueva)</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Preguntas frecuentes con details/summary -->
+    <section class="section faq" id="preguntas" aria-labelledby="preguntas-title">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <svg class="faq-bloom" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-flower"></use></svg>
+          <h2 id="preguntas-title">Resuelve tus dudas</h2>
+          <p>Las preguntas que más aparecen cuando se decide consultar. Si la tuya no está aquí, escríbeme y la conversamos sin compromiso.</p>
+
+          <div class="faq-help">
+            <p class="faq-help__title">¿Te quedó otra duda?</p>
+            <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+            <a class="link-wa" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              <span>Escríbeme por WhatsApp</span>
+              <span class="sr-only"> (se abre en una pestaña nueva)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>
+              <span class="faq-question">¿Cómo sé si es momento de consultar?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>No necesitas tener certeza ni esperar a que exista un problema grave. Si notas cambios que se sostienen en el ánimo, el sueño, el comportamiento o las relaciones de tu hijo, hija o joven —o si algo te preocupa como adulto responsable—, una primera conversación puede ayudarte a ordenar lo que pasa y decidir el siguiente paso.</p>
+            </div>
+          </details>
+
+          <details name="faq">
+            <summary>
+              <span class="faq-question">¿Los padres, madres o cuidadores participan del proceso?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sí, siempre. El acompañamiento incluye entrevistas y devoluciones con quienes cuidan a N.N.J., porque el bienestar también se construye en casa. Todo lo que se conversa se trata con confidencialidad y, según la edad y etapa del joven, se acuerda qué se comparte con la familia.</p>
+            </div>
+          </details>
+
+          <details name="faq">
+            <summary>
+              <span class="faq-question">¿Cuánto dura cada sesión y con qué frecuencia se atiende?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Cada sesión dura entre 45 y 50 minutos. La frecuencia habitual es semanal, aunque se define al inicio según las necesidades de cada N.N.J. y se revisa en conjunto a medida que avanza el proceso.</p>
+            </div>
+          </details>
+
+          <details name="faq">
+            <summary>
+              <span class="faq-question">¿La atención es presencial en Viña del Mar?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sí. La atención presencial se realiza en Viña del Mar, en un espacio pensado para que niños, niñas y jóvenes se sientan cómodos. La dirección exacta y los horarios disponibles se confirman por WhatsApp al agendar. Si vives fuera de la ciudad, escríbeme para evaluar si la atención online es una alternativa adecuada para el caso.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cierre emocional + CTA final -->
+    <section class="section cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel">
+          <svg class="cta-art" viewBox="0 0 420 420" aria-hidden="true" focusable="false">
+            <circle cx="312" cy="214" r="168" fill="#FCF9FA" fill-opacity=".28"/>
+            <circle cx="312" cy="214" r="168" fill="none" stroke="#7E3552" stroke-opacity=".38" stroke-width="1.5"/>
+            <circle cx="246" cy="282" r="126" fill="none" stroke="#231921" stroke-opacity=".16" stroke-width="1.5"/>
+            <path d="M332 30c25 28 25 64 0 90-25-26-25-62 0-90Z" fill="#DDE7E1"/>
+            <path d="M332 30c25 28 25 64 0 90-25-26-25-62 0-90Z" fill="#DDE7E1" transform="rotate(90 332 75)"/>
+            <path d="M332 30c25 28 25 64 0 90-25-26-25-62 0-90Z" fill="#DDE7E1" transform="rotate(180 332 75)"/>
+            <path d="M332 30c25 28 25 64 0 90-25-26-25-62 0-90Z" fill="#DDE7E1" transform="rotate(270 332 75)"/>
+          </svg>
+
+          <div class="cta-copy">
+            <h2 id="cta-title">Cuidar el bienestar emocional también empieza por sentirte acompañado.</h2>
+            <p>No tienes que tener todas las respuestas ni explicarlo todo perfecto. Escríbeme por WhatsApp, cuéntame brevemente qué te preocupa y veamos juntos el siguiente paso.</p>
+          </div>
+
+          <div class="cta-action">
+            <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+            <a class="btn btn--primary btn--xl" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              <span>Agendar por WhatsApp</span>
+              <span class="sr-only"> (se abre en una pestaña nueva)</span>
+            </a>
+            <p class="cta-note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg>
+              <span>Atención presencial en Viña del Mar. Coordinamos día y hora por WhatsApp.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#inicio" aria-label="CFP, Psicología Infanto-Juvenil — Volver al inicio">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="brand-initials">CFP</span>
+              <svg class="brand-petal" viewBox="0 0 24 24" focusable="false"><use href="#icon-flower"></use></svg>
+            </span>
+            <span class="brand-sub" aria-hidden="true">Psicología <span>Infanto-Juvenil</span></span>
+          </a>
+          <p>Acompañamiento psicológico cercano para niños, niñas, jóvenes y sus familias en Viña del Mar.</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-title">Ubicación</p>
+          <p class="footer-place">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg>
+            <span>Viña del Mar, Chile</span>
+          </p>
+          <p class="footer-note">La dirección exacta se comparte al agendar.</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-title">Contacto</p>
+          <p>
+            <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+            <a class="footer-wa" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              <span>Agendar por WhatsApp</span>
+              <span class="sr-only"> (se abre en una pestaña nueva)</span>
+            </a>
+          </p>
+          <p class="footer-note">Horarios: <span class="pending">por confirmar</span></p>
+          <p class="footer-note">Correo: <span class="pending">por confirmar</span></p>
+        </div>
+
+        <nav class="footer-col" aria-label="Enlaces del pie de página">
+          <p class="footer-title">Explora</p>
+          <ul class="footer-links" role="list">
+            <li><a href="#enfoque">Enfoque</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 CFP · Psicología Infanto-Juvenil. Todos los derechos reservados.</p>
+        <a class="footer-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Acceso flotante a la única acción principal, visible solo en móvil -->
+  <!-- PLACEHOLDER WHATSAPP: reemplazar 56900000000 por el número oficial -->
+  <a class="wa-float" href="https://wa.me/56900000000?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20psicolog%C3%ADa%20infanto-juvenil.%20%C2%BFSer%C3%ADa%20posible%20coordinar%20una%20hora%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar consulta por WhatsApp (se abre en una pestaña nueva)" title="Agendar consulta por WhatsApp">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+  </a>
+</body>
+</html>
