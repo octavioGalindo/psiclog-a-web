@@ -32,9 +32,15 @@
   --radius-pill: 999px;
   --shadow-card: 0 24px 46px -30px rgba(35, 25, 33, 0.38);
   --shadow-header: 0 14px 34px -28px rgba(35, 25, 33, 0.45);
-  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
-  --transition: transform 220ms ease, background-color 220ms ease, box-shadow 220ms ease,
-    border-color 220ms ease, color 220ms ease;
+  --shadow-lift: 0 20px 38px -24px rgba(100, 40, 64, 0.45);
+
+  /* Movimiento: los desplazamientos animan solo transform y opacity */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-ui: 220ms;
+  --t-reveal: 420ms;
+  --stagger-step: 70ms;
+  --transition: transform var(--t-ui) var(--ease-calm), background-color var(--t-ui) ease,
+    box-shadow var(--t-ui) var(--ease-calm), border-color var(--t-ui) ease, color var(--t-ui) ease;
 }
 
 /* --------------------------------------------------------------------------
@@ -163,7 +169,7 @@ button {
   font-weight: 600;
   text-decoration: none;
   transform: translateY(-200%);
-  transition: transform 200ms ease, background-color 220ms ease;
+  transition: transform 200ms var(--ease-calm), background-color var(--t-ui) ease;
 }
 
 .skip-link:focus {
@@ -202,7 +208,8 @@ button {
   box-shadow: 0 16px 30px -18px rgba(126, 53, 82, 0.78);
 }
 
-.btn--primary:hover {
+.btn--primary:hover,
+.btn--primary:focus-visible {
   background-color: var(--color-cta-hover);
   transform: translateY(-2px);
   box-shadow: 0 20px 34px -18px rgba(100, 40, 64, 0.72);
@@ -257,20 +264,22 @@ button {
   font-weight: 600;
   line-height: 1.35;
   text-decoration: none;
-  transition: color 220ms ease, border-color 220ms ease;
+  transition: color var(--t-ui) ease, border-color var(--t-ui) ease;
 }
 
 .link-arrow__mark {
   display: inline-block;
-  transition: transform 220ms ease;
+  transition: transform var(--t-ui) var(--ease-calm);
 }
 
-.link-arrow:hover {
+.link-arrow:hover,
+.link-arrow:focus-visible {
   color: var(--color-cta-hover);
   border-bottom-color: currentColor;
 }
 
-.link-arrow:hover .link-arrow__mark {
+.link-arrow:hover .link-arrow__mark,
+.link-arrow:focus-visible .link-arrow__mark {
   transform: translateX(4px);
 }
 
@@ -286,10 +295,11 @@ button {
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 0.22em;
-  transition: color 220ms ease;
+  transition: color var(--t-ui) ease;
 }
 
-.link-wa:hover {
+.link-wa:hover,
+.link-wa:focus-visible {
   color: var(--color-cta-hover);
 }
 
@@ -377,10 +387,11 @@ button {
   height: 0.78rem;
   color: var(--color-cta);
   transform: rotate(10deg);
-  transition: transform 320ms var(--ease);
+  transition: transform 320ms var(--ease-calm);
 }
 
-.brand:hover .brand-petal {
+.brand:hover .brand-petal,
+.brand:focus-visible .brand-petal {
   transform: rotate(100deg);
 }
 
@@ -420,7 +431,7 @@ button {
   font-weight: 500;
   line-height: 1.3;
   text-decoration: none;
-  transition: color 220ms ease;
+  transition: color var(--t-ui) ease;
 }
 
 .nav-list a::after {
@@ -434,14 +445,16 @@ button {
   background-color: var(--color-cta);
   transform: scaleX(0);
   transform-origin: left center;
-  transition: transform 220ms ease;
+  transition: transform var(--t-ui) var(--ease-calm);
 }
 
-.nav-list a:hover {
+.nav-list a:hover,
+.nav-list a:focus-visible {
   color: var(--color-cta);
 }
 
 .nav-list a:hover::after,
+.nav-list a:focus-visible::after,
 .nav-list a[aria-current="location"]::after {
   transform: scaleX(1);
 }
@@ -488,7 +501,7 @@ button {
   height: 1.8px;
   border-radius: var(--radius-pill);
   background-color: currentColor;
-  transition: transform 220ms ease;
+  transition: transform var(--t-ui) var(--ease-calm);
 }
 
 .menu-toggle[aria-expanded="true"] .menu-toggle__icon span:first-child {
@@ -763,8 +776,8 @@ button {
 }
 
 .card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-card);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lift);
 }
 
 .card h3 {
@@ -934,7 +947,7 @@ button {
 }
 
 .card--experience:hover {
-  box-shadow: 0 26px 44px -26px rgba(35, 25, 33, 0.6);
+  box-shadow: 0 24px 42px -24px rgba(100, 40, 64, 0.58);
 }
 
 .card--experience h3 {
@@ -1138,7 +1151,7 @@ button {
   line-height: 1.4;
   list-style: none;
   cursor: pointer;
-  transition: color 220ms ease;
+  transition: color var(--t-ui) ease;
 }
 
 .faq-list summary::-webkit-details-marker {
@@ -1157,7 +1170,7 @@ button {
   border: 1px solid rgba(35, 25, 33, 0.08);
   border-radius: 50%;
   background-color: var(--color-calm);
-  transition: background-color 220ms ease, border-color 220ms ease;
+  transition: background-color var(--t-ui) ease, border-color var(--t-ui) ease;
 }
 
 .faq-toggle::before,
@@ -1171,7 +1184,7 @@ button {
   border-radius: var(--radius-pill);
   background-color: var(--color-cta);
   transform: translate(-50%, -50%);
-  transition: transform 220ms ease, background-color 220ms ease;
+  transition: transform var(--t-ui) var(--ease-calm), background-color var(--t-ui) ease;
 }
 
 .faq-toggle::after {
@@ -1191,30 +1204,51 @@ details[open] > summary .faq-toggle::after {
   transform: translate(-50%, -50%) rotate(0deg);
 }
 
+/* Acordeón suave: la respuesta es una rejilla de una fila que pasa de 0fr a
+   1fr (sin rebotes). Sin JavaScript la respuesta simplemente se muestra u
+   oculta de forma nativa; .faq-ready lo añade script.js al animar. */
 .faq-answer {
-  padding: 0 clamp(2.6rem, 6vw, 4.5rem) clamp(1.25rem, 2.2vw, 1.6rem) 0;
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows var(--t-reveal) var(--ease-calm);
+}
+
+.faq-answer__inner {
+  min-height: 0;
+  overflow: hidden;
 }
 
 .faq-answer p {
-  max-width: 58ch;
+  max-width: calc(58ch + clamp(2.6rem, 6vw, 4.5rem));
+  padding: 0 clamp(2.6rem, 6vw, 4.5rem) clamp(1.25rem, 2.2vw, 1.6rem) 0;
   color: var(--color-muted);
   font-size: clamp(0.97rem, 0.94rem + 0.18vw, 1.04rem);
   line-height: 1.72;
 }
 
-details[open] .faq-answer {
-  animation: faq-reveal 280ms ease both;
+.faq-ready .faq-answer {
+  grid-template-rows: 0fr;
 }
 
-@keyframes faq-reveal {
-  from {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.faq-ready .faq-answer.is-open {
+  grid-template-rows: 1fr;
+}
+
+/* El icono +/− acompaña la animación (se sincroniza con .is-open) */
+.faq-ready details > summary .faq-toggle {
+  background-color: var(--color-calm);
+}
+
+.faq-ready details > summary .faq-toggle::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faq-ready details.is-open > summary .faq-toggle {
+  background-color: var(--color-surface);
+}
+
+.faq-ready details.is-open > summary .faq-toggle::after {
+  transform: translate(-50%, -50%) rotate(0deg);
 }
 
 /* --------------------------------------------------------------------------
@@ -1386,10 +1420,11 @@ details[open] .faq-answer {
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 0.22em;
-  transition: color 220ms ease;
+  transition: color var(--t-ui) ease;
 }
 
-.footer-wa:hover {
+.footer-wa:hover,
+.footer-wa:focus-visible {
   color: var(--color-cta-hover);
 }
 
@@ -1409,10 +1444,11 @@ details[open] .faq-answer {
   color: var(--color-muted);
   font-size: 0.94rem;
   text-decoration: none;
-  transition: color 220ms ease;
+  transition: color var(--t-ui) ease;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-links a:focus-visible {
   color: var(--color-cta);
   text-decoration: underline;
   text-underline-offset: 0.2em;
@@ -1702,7 +1738,7 @@ details[open] .faq-answer {
     visibility: hidden;
     pointer-events: none;
     transform: translateY(0.5rem);
-    transition: var(--transition), opacity 220ms ease, visibility 220ms ease;
+    transition: var(--transition), opacity var(--t-ui) ease, visibility var(--t-ui) ease;
   }
 
   .wa-float.is-visible {
@@ -1712,9 +1748,11 @@ details[open] .faq-answer {
     transform: translateY(0);
   }
 
-  .wa-float:hover {
+  .wa-float:hover,
+  .wa-float:focus-visible {
     background-color: var(--color-cta-hover);
     transform: translateY(-2px);
+    box-shadow: 0 20px 34px -12px rgba(100, 40, 64, 0.55);
   }
 
   .wa-float .icon {
@@ -1770,6 +1808,55 @@ details[open] .faq-answer {
 }
 
 /* --------------------------------------------------------------------------
+   Movimiento editorial de baja carga
+   Tokens en :root (--ease-calm, --t-ui, --t-reveal, --stagger-step).
+   Los desplazamientos animan solo transform y opacity.
+   -------------------------------------------------------------------------- */
+
+/* Reveal único al hacer scroll. Las clases .reveal-ready y .is-revealed las
+   gestiona script.js; sin JS o sin IntersectionObserver nada queda oculto. */
+.reveal-ready .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity var(--t-reveal) var(--ease-calm) calc(var(--stagger-step) * var(--stagger-index, 0)),
+    transform var(--t-reveal) var(--ease-calm) calc(var(--stagger-step) * var(--stagger-index, 0));
+}
+
+.reveal-ready .reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger contenido: solo celdas del bento (máx. 4) y pasos del proceso (3) */
+.bento-grid > .reveal:nth-child(1),
+.process-list > .reveal:nth-child(1) {
+  --stagger-index: 0;
+}
+
+.bento-grid > .reveal:nth-child(2),
+.process-list > .reveal:nth-child(2) {
+  --stagger-index: 1;
+}
+
+.bento-grid > .reveal:nth-child(3),
+.process-list > .reveal:nth-child(3) {
+  --stagger-index: 2;
+}
+
+.bento-grid > .reveal:nth-child(4) {
+  --stagger-index: 3;
+}
+
+/* Parallax mínimo (máx. 16 px) solo en escritorio con puntero fino y hover:
+   script.js escribe --parallax-y en .hero-media según el scroll. */
+@media (min-width: 64rem) and (hover: hover) and (pointer: fine) {
+  .hero-media {
+    transform: translate3d(0, var(--parallax-y, 0px), 0);
+  }
+}
+
+/* --------------------------------------------------------------------------
    Preferencias de movimiento reducido
    -------------------------------------------------------------------------- */
 
@@ -1784,16 +1871,30 @@ details[open] .faq-answer {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .reveal-ready .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
   }
 
   .card:hover,
   .btn:hover,
-  .wa-float:hover {
+  .btn:focus-visible,
+  .wa-float:hover,
+  .wa-float:focus-visible {
     transform: none;
   }
 
-  .link-arrow:hover .link-arrow__mark {
+  .link-arrow:hover .link-arrow__mark,
+  .link-arrow:focus-visible .link-arrow__mark {
     transform: none;
+  }
+
+  .hero-media {
+    transform: none !important;
   }
 }
